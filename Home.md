@@ -3,6 +3,23 @@ SPRINRT 1 (MAKER BOT)
 FLOW CHART:
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 SPRINT BUILDING:
    Here maker bot is made of acrylic sheet.Specialy there are two parts of it,main part of maker bot hold the marker with a and the part parts acts like a stand or an supporting structure to get attached with a stepper motor whuch helps in the rotaion(to and fro) of maker bot.The marker is held in hole which is drilled on maker bot.A servo motor is connected which makes the up and down movement of maker bot(movement is according to the need ,as the surface of work piece i.e,is not plan).A cuboidal structure made up of acrylic sheet holds both maker bot and a stepper motor.
 
